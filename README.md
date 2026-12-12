@@ -18,14 +18,24 @@ NexaWork; görevler, ekip üyeleri ve kurumsal mesajlaşmayı tek çalışma ala
 
 - HTML5
 - CSS3
-- JavaScript
+- React 19
+- JSX
+- Vite
 - LocalStorage
 
 ## Çalıştırma
 
-Dosyaları bir klasöre indirin ve `index.html` dosyasını tarayıcıda açın.
+```bash
+npm install
+npm run dev
+```
 
-Alternatif olarak VS Code içinde Live Server uzantısı kullanılabilir.
+Production build oluşturmak için:
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Demo Girişi
 
